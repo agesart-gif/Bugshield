@@ -1,0 +1,18 @@
+
+> dev
+> vite dev --port 3000
+
+2:15:09 PM [vite] ⬥ Netlify
+2:15:09 PM [vite] ⬥ Netlify Adding local .netlify folder to .gitignore file...
+2:15:11 PM [vite] ⬥ Netlify Environment loaded
+2:15:11 PM [vite] ⬥ Netlify Middleware loaded. Emulating features: aiGateway, blobs, edgeFunctions, environmentVariables, functions, geolocation, headers, images, redirects, static.
+2:15:11 PM [vite] ⬥ Netlify 💭 Linking this project to a Netlify site lets you deploy your site, use any environment variables defined on your team and site and much more. Run npx netlify init to get started.
+
+  VITE v7.3.1  ready in 3598 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+[vite] connected.
+2:29:47 PM [vite] (client) hmr update /src/styles.css, /@fs//app/node_modules/tailwindcss/index.css, /src/routes/product/$productId.tsx, /src/routes/product/$productId.tsx?tsr-split=component
+2:29:47 PM [vite] (ssr) page reload src/routes/product/$productId.tsx
+[vite] program reload

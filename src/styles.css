@@ -2,8 +2,23 @@
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #faf9f6; /* Subtle off-white for a natural stone feel */
+  color: #1a1a1a;
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #1a1a1a;
+  color: #faf9f6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 code {
