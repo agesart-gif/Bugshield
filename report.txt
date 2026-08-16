@@ -1,0 +1,249 @@
+--- CATALOGUE INVENTORY REPORT ---
+
+CATEGORY: 01. MINING, QUARRYING & STONE EXCAVATION
+  → SUBCATEGORY: Granite Mining
+  → PRODUCT COUNT: 4
+  → PRODUCT PAGES CREATED: 4
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 4 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 4 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Marble Mining
+  → PRODUCT COUNT: 5
+  → PRODUCT PAGES CREATED: 5
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 5 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 5 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Quarry Services
+  → PRODUCT COUNT: 6
+  → PRODUCT PAGES CREATED: 6
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 6 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 6 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Stone Excavation
+  → PRODUCT COUNT: 6
+  → PRODUCT PAGES CREATED: 6
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 6 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 6 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 02. NATURAL STONE & RAW MATERIAL
+  → SUBCATEGORY: Global Supply
+  → PRODUCT COUNT: 6
+  → PRODUCT PAGES CREATED: 6
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 6 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 6 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 03. STONE PROCESSING & FINISHING
+  → SUBCATEGORY: Manufacturing
+  → PRODUCT COUNT: 7
+  → PRODUCT PAGES CREATED: 7
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 7 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 7 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 04. HOME INTERIOR MARBLE PRODUCTS
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 1
+  → PRODUCT PAGES CREATED: 1
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 1 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 1 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 05. MARBLE KITCHEN & DINING
+  → SUBCATEGORY: Kitchen & Dining
+  → PRODUCT COUNT: 19
+  → PRODUCT PAGES CREATED: 19
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 19 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 19 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 06. MARBLE BATHROOM & SANITARYWARE
+  → SUBCATEGORY: Bathroom
+  → PRODUCT COUNT: 10
+  → PRODUCT PAGES CREATED: 10
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 10 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 10 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Washbasins
+  → PRODUCT COUNT: 11
+  → PRODUCT PAGES CREATED: 11
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 11 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 11 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 07. PLANTERS, POTS & BOTANICAL DÉCOR
+  → SUBCATEGORY: Indoor
+  → PRODUCT COUNT: 6
+  → PRODUCT PAGES CREATED: 6
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 6 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 6 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Outdoor
+  → PRODUCT COUNT: 7
+  → PRODUCT PAGES CREATED: 7
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 7 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 7 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 08. HOME DÉCOR & LIFESTYLE
+  → SUBCATEGORY: Home Décor
+  → PRODUCT COUNT: 17
+  → PRODUCT PAGES CREATED: 17
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 17 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 17 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 09. PUJA, TEMPLE & SPIRITUAL PRODUCTS
+  → SUBCATEGORY: Pooja & Temple
+  → PRODUCT COUNT: 15
+  → PRODUCT PAGES CREATED: 15
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 15 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 15 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 10. ARCHITECTURAL STONE
+  → SUBCATEGORY: Architectural Stone
+  → PRODUCT COUNT: 19
+  → PRODUCT PAGES CREATED: 19
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 19 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 19 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 11. HERITAGE, TEMPLE & TRADITIONAL ARCHITECTURE
+  → SUBCATEGORY: Heritage Architecture
+  → PRODUCT COUNT: 5
+  → PRODUCT PAGES CREATED: 5
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 5 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 5 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Temple Architecture
+  → PRODUCT COUNT: 10
+  → PRODUCT PAGES CREATED: 10
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 10 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 10 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 12. MARBLE & STONE SCULPTURE
+  → SUBCATEGORY: Sculptures
+  → PRODUCT COUNT: 13
+  → PRODUCT PAGES CREATED: 13
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 13 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 13 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 13. FOUNTAINS & WATER FEATURES
+  → SUBCATEGORY: Fountains & Water Features
+  → PRODUCT COUNT: 11
+  → PRODUCT PAGES CREATED: 11
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 11 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 11 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 14. LANDSCAPE & OUTDOOR STONE
+  → SUBCATEGORY: Outdoor & Landscape
+  → PRODUCT COUNT: 13
+  → PRODUCT PAGES CREATED: 13
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 13 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 13 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 15. HOSPITALITY PRODUCTS
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 1
+  → PRODUCT PAGES CREATED: 1
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 1 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 1 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Public Art
+  → PRODUCT COUNT: 2
+  → PRODUCT PAGES CREATED: 2
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 2 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 2 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 16. OFFICE & CORPORATE PRODUCTS
+  → SUBCATEGORY: Office & Corporate
+  → PRODUCT COUNT: 10
+  → PRODUCT PAGES CREATED: 10
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 10 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 10 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 17. LUXURY GIFTS & CORPORATE GIFTS
+  → SUBCATEGORY: Gifts & Lifestyle
+  → PRODUCT COUNT: 12
+  → PRODUCT PAGES CREATED: 12
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 12 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 12 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 18. INLAY, MOSAIC & DECORATIVE STONE ART
+  → SUBCATEGORY: Inlay & Mosaic
+  → PRODUCT COUNT: 11
+  → PRODUCT PAGES CREATED: 11
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 11 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 11 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 19. MARBLE & NATURAL STONE FURNITURE
+  → SUBCATEGORY: Furniture
+  → PRODUCT COUNT: 13
+  → PRODUCT PAGES CREATED: 13
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 13 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 13 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 20. MONUMENTS, MEMORIALS & PUBLIC ART
+  → SUBCATEGORY: Public Art
+  → PRODUCT COUNT: 4
+  → PRODUCT PAGES CREATED: 4
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 4 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 4 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 21. CUSTOM PROJECTS & BESPOKE MANUFACTURING
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 8
+  → PRODUCT PAGES CREATED: 8
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 8 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 8 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 22. EXPORT & GLOBAL STONE SUPPLY
+  → SUBCATEGORY: Global Supply
+  → PRODUCT COUNT: 7
+  → PRODUCT PAGES CREATED: 7
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 7 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 7 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 23. STONE RESEARCH, DESIGN & DEVELOPMENT
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 1
+  → PRODUCT PAGES CREATED: 1
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 1 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 1 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 24. DIGITAL DESIGN & VISUALIZATION
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 1
+  → PRODUCT PAGES CREATED: 1
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 1 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 1 (Pricing & exact specs to be confirmed)
+
+CATEGORY: 25. MANUFACTURING & PRODUCTION SERVICES
+  → SUBCATEGORY: Custom / OEM / Private Label
+  → PRODUCT COUNT: 1
+  → PRODUCT PAGES CREATED: 1
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 1 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 1 (Pricing & exact specs to be confirmed)
+  → SUBCATEGORY: Manufacturing
+  → PRODUCT COUNT: 10
+  → PRODUCT PAGES CREATED: 10
+  → MISSING DATA: 0 (Most have base data, specifics pending)
+  → MISSING IMAGES: 10 (Using placeholders until client provides actuals)
+  → ITEMS REQUIRING CLIENT CONFIRMATION: 10 (Pricing & exact specs to be confirmed)

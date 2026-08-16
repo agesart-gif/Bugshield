@@ -1,5 +1,6 @@
-import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
-
+import { HeadContent, Scripts, createRootRoute, Outlet } from '@tanstack/react-router'
+import { Header } from '@/components/Header'
+import { Footer } from '@/components/Footer'
 
 import '../styles.css'
 
@@ -14,12 +15,25 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'BugShield',
+        title: 'AGES ART - Premium Natural Stone, Art & Architecture',
       },
     ],
   }),
+  component: RootComponent,
   shellComponent: RootDocument,
 })
+
+function RootComponent() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Header />
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
+  )
+}
 
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
